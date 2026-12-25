@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Swayam Events for event planning and decoration enquiries.">
+    <title>Swayam Events | Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header>
+        <div class="navbar">
+            <a href="index.html" class="logo">Swayam Events</a>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html" aria-current="page">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="intro">
+            <h1>Contact Us</h1>
+            <p>Have an event in mind? Send us a message.</p>
+        </section>
+
+        <section class="contact-section">
+            <div class="contact-info">
+                <h2>Get in Touch</h2>
+                <p><strong>Business:</strong> Swayam Events</p>
+                <p><strong>Address:</strong> 123 Celebration Road, Pune, India (Fictional)</p>
+                <p><strong>Email:</strong> hello@swayamevents.example</p>
+                <p><strong>Phone:</strong> +91 90000 00000 (Fictional)</p>
+                <p><strong>Opening Hours:</strong> Monday to Saturday, 10 AM – 6 PM</p>
+            </div>
+
+            <div class="contact-form">
+                <h2>Send a Message</h2>
+
+                <form id="contactForm">
+                    <label for="name">Full Name (Required)</label>
+                    <input type="text" id="name" name="name" required
+                           aria-describedby="nameError">
+                    <small id="nameError" class="error"></small>
+
+                    <label for="email">Email Address (Required)</label>
+                    <input type="email" id="email" name="email" required
+                           aria-describedby="emailError">
+                    <small id="emailError" class="error"></small>
+
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject">
+
+                    <label for="message">Your Message (Required)</label>
+                    <textarea id="message" name="message" rows="5" required
+                              aria-describedby="messageError"></textarea>
+                    <small id="messageError" class="error"></small>
+
+                    <button type="submit" class="btn">Send Message</button>
+
+                    <p id="formStatus" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Swayam Events. All rights reserved.</p>
+        <p>Creative Event & Decoration Services</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
