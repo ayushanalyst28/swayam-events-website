@@ -31,8 +31,9 @@ Swayam Events is a fictional event planning and decoration business website deve
 
 ### Lighthouse Results
 - Performance: 100
-- Accessibility: 96
-- Best Practices: 100
+- Accessibility: 100
+- Best Practices: 96
+- Seo: 100
 
 ### axe DevTools Results
 All five pages were scanned. No automated accessibility issues were detected.
