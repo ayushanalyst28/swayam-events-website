@@ -47,7 +47,7 @@ All five pages were scanned. No automated accessibility issues were detected.
 - style.css
 - script.js
 - AUDIT.md
-
+- Swayam_Events_Lighthouse_Screenshots.pdf
 ## Purpose
 The purpose of this project is to create a responsive, accessible and user-friendly multi-page business website.
 
