@@ -15,13 +15,13 @@ The website contains five pages:
 
 All five pages were tested using Google Chrome Lighthouse.
 
-| Page | Performance | Accessibility | Best Practices |
+| Page | Performance | Accessibility | Best Practices | Seo |
 |---|---:|---:|---:|
-| Home | 100 | 96 | 100 |
-| Services | 100 | 96 | 100 |
-| About | 100 | 96 | 100 |
-| Gallery | 100 | 96 | 100 |
-| Contact | 100 | 96 | 100 |
+| Home | 100 | 100 | 96 | 100 |
+| Services | 100 | 100 | 96 | 100 |
+| About | 100 | 100 | 96 | 100 |
+| Gallery | 100 | 100 | 96 | 100 |
+| Contact | 100 | 100 | 96 | 100 |
 
 ## Accessibility Checks
 
@@ -52,9 +52,10 @@ The accessibility features listed above were implemented and checked during deve
 
 ## Final Result
 
-- Accessibility score: 96 on all five pages.
+- Accessibility score: 100 on all five pages.
 - Performance score: 100 on all five pages.
-- Best Practices score: 100 on all five pages.
+- Best Practices score: 96 on all five pages.
+- Seo: 100 on all five pages.
 
 The website meets the learner guide's minimum Lighthouse accessibility requirement of 95.
 
